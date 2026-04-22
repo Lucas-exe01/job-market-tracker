@@ -8,6 +8,7 @@ venv/
 
 # Tooling caches
 .pytest_cache/
+*.egg-info/
 
 # Local data
 data/*.db
