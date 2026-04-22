@@ -1,0 +1,18 @@
+# Byte-compiled files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Tooling caches
+.pytest_cache/
+
+# Local data
+data/*.db
+data/*.sqlite3
+
+# OS/editor artifacts
+.DS_Store
+Thumbs.db

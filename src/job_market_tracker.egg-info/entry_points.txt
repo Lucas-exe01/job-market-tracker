@@ -1,0 +1,2 @@
+[console_scripts]
+job-market-tracker = job_market_tracker.cli:cli
